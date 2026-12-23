@@ -1,0 +1,13 @@
+{
+  "benford_ok": false,
+  "first": {
+    "mad": 0.03299301539041005,
+    "conformity": "nonconformity",
+    "n": 1289169
+  },
+  "first_two": {
+    "mad": 0.003343191423536692,
+    "conformity": "nonconformity",
+    "n": 1289169
+  }
+}

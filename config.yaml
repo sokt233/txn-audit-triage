@@ -1,0 +1,32 @@
+paths:
+  raw_train: data/raw/fraudTrain.csv
+  raw_test: data/raw/fraudTest.csv
+  processed: data/processed
+  reports: reports
+  figures: reports/figures
+
+seed: 42
+
+# Kapasitas review auditor: berapa transaksi yang sanggup diperiksa manual
+review_budgets: [100, 500, 1000, 5000]
+main_k: 500
+
+benford:
+  min_amount: 1.0        # nominal < 1 dibuang, digit pertamanya dari sen
+  min_group_size: 100    # kartu/merchant dengan transaksi lebih sedikit tidak diuji
+
+rules:
+  night_hours: [22, 23, 0, 1, 2, 3, 4, 5]
+  thresholds: [100, 500, 1000]   # batas nominal; "tepat di bawah batas" = di bawah t sejauh below_margin
+  below_margin: 0.05
+  burst_1h: 3                    # >= 3 transaksi lain dalam 1 jam terakhir
+  far_km: 100
+
+models:
+  iforest:
+    n_estimators: 300
+    max_samples: 256
+
+explain:
+  top_n_reasons: 3
+  explain_k: 500

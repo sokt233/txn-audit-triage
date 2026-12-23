@@ -1,0 +1,18 @@
+# data tidak di-commit
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# hasil besar
+reports/*.parquet
+reports/*.joblib
+
+# python
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+.env
+.ruff_cache/
+.pytest_cache/

@@ -1,0 +1,14 @@
+,precision@100,precision@500,precision@1000
+tanpa aturan (models_only),0.26,0.27,0.265
+semua aturan,0.47,0.4,0.323
+jam malam lama 00-05 sebagai ganti 22-05,0.4,0.19,0.125
+hanya r_round_amount,0.04,0.218,0.248
+semua kecuali r_round_amount,0.46,0.398,0.323
+hanya r_night,0.51,0.522,0.468
+semua kecuali r_night,0.41,0.132,0.104
+hanya r_below_threshold,0.51,0.268,0.156
+semua kecuali r_below_threshold,0.24,0.396,0.273
+hanya r_burst_1h,0.59,0.164,0.095
+semua kecuali r_burst_1h,0.44,0.426,0.299
+hanya r_far_from_home,0.27,0.232,0.176
+semua kecuali r_far_from_home,0.76,0.384,0.225
